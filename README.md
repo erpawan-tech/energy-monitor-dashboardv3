@@ -23,3 +23,7 @@ Browser dashboard for a 3-phase energy monitor (ESP32 + A7670C LTE). It connects
 | [v2](https://github.com/erpawan-tech/energy-monitor-dashboardv2) | live data over MQTT (WebSocket), online/offline status |
 | **v3** | same code as v2 (copy) |
 | [v4](https://github.com/erpawan-tech/energy-monitor-dashboardv4) | **current**: offline timeout 30 s, full documentation |
+
+## License
+
+[MIT](LICENSE) (c) 2026 Pawan Singh.
